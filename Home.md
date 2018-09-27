@@ -1,11 +1,12 @@
 ﻿# What is WoA Installer?
 **WoA Installer** is an application that will help you to easily install Windows 10 ARM on your mobile device (such as Lumia 950XL) or Raspberry Pi device!
 
-# WoA Installer for Lumia
-Lumia 950 Series run Windows 10 ARM quite well, specially the XL. 
+## WoA Installer for Lumia
+Bellow we can see the main interface of WoA Installer. Lumia 950 Series run Windows 10 ARM quite well, specially the XL. 
+
 ![image](https://user-images.githubusercontent.com/3109851/43066098-05c1f41c-8e64-11e8-935c-92748f36ecfd.png)
 
-## Dual Boot
+### Dual Boot
 You don't have to ditch Windows 10 Phone 😃 You can **keep it!**! Using this tool, you can enable Dual Boot in literally 2 clicks. Please, check [this video](https://www.youtube.com/watch?v=3j2rWL4hHGc) to see a demonstration of the feature.
 
 # Requirements
